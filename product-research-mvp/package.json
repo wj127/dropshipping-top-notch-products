@@ -1,0 +1,28 @@
+{
+  "name": "product-research-mvp",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "lint": "turbo lint",
+    "format": "prettier --write \"**/*.{ts,tsx,json,md}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,json,md}\"",
+    "db:migrate": "turbo db:migrate --filter=@prm/db",
+    "db:create-migration": "turbo db:create-migration --filter=@prm/db",
+    "prm": "bun run --filter=@prm/cli cli --"
+  },
+  "devDependencies": {
+    "turbo": "latest",
+    "typescript": "^5.5.0",
+    "prettier": "^3.3.0",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "eslint": "^9.0.0",
+    "@types/node": "^22.0.0"
+  },
+  "packageManager": "bun@1.1.0"
+}

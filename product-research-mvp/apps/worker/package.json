@@ -1,0 +1,10 @@
+{
+  "name": "@prm/worker",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "build": "echo 'worker: not yet implemented'",
+    "dev": "echo 'worker: not yet implemented'",
+    "lint": "echo 'worker: not yet implemented'"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "@prm/web",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "build": "echo 'web: not yet implemented'",
+    "dev": "echo 'web: not yet implemented'",
+    "lint": "echo 'web: not yet implemented'"
+  }
+}

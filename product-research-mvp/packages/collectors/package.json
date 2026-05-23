@@ -1,0 +1,29 @@
+{
+  "name": "@prm/collectors",
+  "version": "0.0.1",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "bun": "./src/index.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "lint": "eslint src/"
+  },
+  "dependencies": {
+    "@prm/types": "workspace:*",
+    "@prm/core": "workspace:*",
+    "@prm/db": "workspace:*",
+    "@prm/config": "workspace:*",
+    "playwright": "^1.45.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0"
+  }
+}
